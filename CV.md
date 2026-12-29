@@ -8,7 +8,7 @@ Superconducting qubits and microwave modeling · Semiconductor devices and TCAD 
 
 ## Education
 
-**Khulna University of Engineering & Technology (KUET)**, Bangladesh, August 2026
+**Khulna University of Engineering & Technology (KUET)**, Bangladesh, August 2026<br>
 B.Sc. in Electrical and Electronic Engineering
 
 - CGPA 3.62 / 4.00 (last 60 credits 3.78, final term 3.80)
