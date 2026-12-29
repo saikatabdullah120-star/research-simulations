@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "For a result, please cite the paper it comes from. The papers are listed under references."
+type: software
+title: "Research simulations: figures and scripts"
+repository-code: "https://github.com/saikatabdullah120-star/research-simulations"
+authors:
+  - family-names: "Al Soykot"
+    given-names: "Abdullah"
+    affiliation: "Khulna University of Engineering & Technology"
+references:
+  - type: conference-paper
+    title: "Catalytic gate-engineered double-gate junction-less vertical TFET for sensing hydrogen gas: A comparative study"
+    authors:
+      - {family-names: Chakma, given-names: D.}
+      - {family-names: Hossain, given-names: M. S.}
+      - {family-names: Al Soykot, given-names: A.}
+      - {family-names: Alam, given-names: M. N. K.}
+    year: 2025
+    doi: 10.1109/EICT68394.2025.11355504
+  - type: conference-paper
+    title: "Wavelength-controlled far-field optical binding for substrate-independent clustering of plasmonic gold nanospheres in fluidic environment"
+    authors:
+      - {family-names: Arnob, given-names: S. K.}
+      - {family-names: Al Soykot, given-names: A.}
+      - {family-names: Banik, given-names: D.}
+      - {family-names: Biswas, given-names: P.}
+    year: 2025
+    doi: 10.1109/QPAIN66474.2025.11171907
+  - type: conference-paper
+    title: "Highly sensitive SPR biosensor based on Ag/Pd bimetallic films and halide perovskite for uric acid detection"
+    authors:
+      - {family-names: Biswas, given-names: P.}
+      - {family-names: Banik, given-names: D.}
+      - {family-names: Arnob, given-names: S. K.}
+      - {family-names: Al Soykot, given-names: A.}
+    year: 2025
+    doi: 10.1109/QPAIN66474.2025.11172083

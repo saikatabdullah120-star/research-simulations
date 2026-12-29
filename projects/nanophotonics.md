@@ -12,7 +12,7 @@
 
 ![Sensitivity and quality factor of the silver-only and full sensor stacks](../figures/uric_acid_sensor.png)
 
-*New plot of the simulated values printed in the paper. Script: [published_results.py](../scripts/published_results.py).*
+*New plot of the simulated values printed in the paper. Script: [published_results.py](../scripts/published_results.py), [data](../data).*
 
 **Paper:** P. Biswas, D. Banik, S. K. Arnob and A. Al Soykot, "Highly sensitive SPR biosensor based on Ag/Pd bimetallic films and halide perovskite for uric acid detection," IEEE QPAIN, 2025. [doi: 10.1109/QPAIN66474.2025.11172083](https://doi.org/10.1109/QPAIN66474.2025.11172083)
 
@@ -24,7 +24,7 @@
 
 **My part:** Co-author.
 
-**Result:** For wavelengths of 630 to 700 nm, the simulated force between the particles is attractive, so they gather into a cluster.
+**Result:** For wavelengths of 630 to 700 nm, the simulated force between the particles is attractive. The paper finds it strong enough to overcome Brownian motion, which points to clustering. This is a simulation, not an experiment.
 
 **Paper:** S. K. Arnob, A. Al Soykot, D. Banik and P. Biswas, "Wavelength-controlled far-field optical binding for substrate-independent clustering of plasmonic gold nanospheres in fluidic environment," IEEE QPAIN, 2025. [doi: 10.1109/QPAIN66474.2025.11171907](https://doi.org/10.1109/QPAIN66474.2025.11171907)
 
@@ -38,8 +38,8 @@
 
 **Status:** Manuscript under review. Results will be added after publication.
 
-![Gradient and scattering force on a small sphere against its radius](../figures/optical_forces.png)
+![Forward force of light on a polystyrene sphere against its radius](../figures/background/mie_force.png)
 
-*Textbook illustration of optical forces on a small sphere, not a result from this project. Script: [optical_forces.py](../scripts/optical_forces.py).*
+*Textbook illustration, not a result from this project. A plane wave only pushes a sphere forward, so this does not explain a sideways force. [Model and code](https://github.com/saikatabdullah120-star/device-physics-tools/blob/main/docs/mie.md)*
 
-Reference: Y. Harada and T. Asakura, [Opt. Commun. 124, 529 (1996)](https://doi.org/10.1016/0030-4018(95)00753-9)
+Reference: C. F. Bohren and D. R. Huffman, *Absorption and Scattering of Light by Small Particles* (Wiley, 1983)

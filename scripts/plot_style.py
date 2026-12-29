@@ -1,18 +1,19 @@
-"""Shared plot style and output folder."""
+"""Shared figure style. Colours have at least 3:1 contrast on white."""
 from pathlib import Path
+
 import matplotlib
 
 matplotlib.use("Agg")
-import matplotlib.pyplot as plt
+import matplotlib.pyplot as plt  # noqa: E402
 
-FIGURES = Path(__file__).resolve().parent.parent / "figures"
-BLUE, ORANGE, AQUA = "#257de0", "#f47230", "#00b894"
-INK, MUTED, GRID, AXIS = "#191919", "#666666", "#e7e7e7", "#c2c2c2"
+FIGURES = Path(__file__).resolve().parents[1] / "figures"
+BLUE, ORANGE, GREEN = "#1f6fd1", "#c2500a", "#0b7d5e"
+INK, MUTED, GRID, AXIS = "#191919", "#5c5c5c", "#e7e7e7", "#b5b5b5"
 
 plt.rcParams.update({
-    "font.family": "DejaVu Sans", "font.size": 10,
-    "axes.titlesize": 11, "axes.titleweight": "bold", "axes.titlelocation": "left",
-    "axes.edgecolor": AXIS, "axes.labelcolor": MUTED, "text.color": INK,
+    "font.family": "DejaVu Sans", "font.size": 11,
+    "axes.titlesize": 12, "axes.titleweight": "bold", "axes.titlelocation": "left",
+    "axes.edgecolor": AXIS, "axes.labelcolor": INK, "text.color": INK,
     "xtick.color": MUTED, "ytick.color": MUTED,
     "axes.spines.top": False, "axes.spines.right": False,
     "axes.grid": True, "grid.color": GRID, "grid.linewidth": 0.8, "axes.axisbelow": True,
@@ -21,8 +22,9 @@ plt.rcParams.update({
 
 
 def save(fig, name, note):
-    """Write the figure with a note that says what it is."""
-    fig.text(0.01, 0.005, note, fontsize=8, color=MUTED, ha="left", va="bottom")
+    """Write the figure with a line that says what it is."""
+    FIGURES.mkdir(exist_ok=True)
+    fig.text(0.01, 0.008, note, fontsize=8.5, color=MUTED, ha="left", va="bottom")
     fig.tight_layout(rect=(0, 0.05, 1, 1))
-    fig.savefig(FIGURES / name, dpi=200)
+    fig.savefig(FIGURES / name, dpi=200, metadata={"Software": None})
     plt.close(fig)

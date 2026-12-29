@@ -25,9 +25,9 @@ B.Sc. in Electrical and Electronic Engineering
 
 ## Publications
 
-1. D. Chakma, M. S. Hossain, **A. Al Soykot** and M. N. K. Alam, "Catalytic gate-engineered double-gate junction-less vertical TFET for sensing hydrogen gas: A comparative study," *Proc. 7th Int. Conf. Electrical Information and Communication Technology (EICT)*, 2025. [doi](https://doi.org/10.1109/EICT68394.2025.11355504)
-2. S. K. Arnob, **A. Al Soykot**, D. Banik and P. Biswas, "Wavelength-controlled far-field optical binding for substrate-independent clustering of plasmonic gold nanospheres in fluidic environment," *Proc. Int. Conf. Quantum Photonics, Artificial Intelligence, and Networking (QPAIN)*, 2025. [doi](https://doi.org/10.1109/QPAIN66474.2025.11171907)
-3. P. Biswas, D. Banik, S. K. Arnob and **A. Al Soykot**, "Highly sensitive SPR biosensor based on Ag/Pd bimetallic films and halide perovskite for uric acid detection," *Proc. QPAIN*, 2025. [doi](https://doi.org/10.1109/QPAIN66474.2025.11172083)
+1. D. Chakma, M. S. Hossain, **A. Al Soykot** and M. N. K. Alam, "Catalytic gate-engineered double-gate junction-less vertical TFET for sensing hydrogen gas: A comparative study," *Proc. 7th Int. Conf. Electrical Information and Communication Technology (EICT)*, 2025, pp. 1–6. [doi](https://doi.org/10.1109/EICT68394.2025.11355504)
+2. S. K. Arnob, **A. Al Soykot**, D. Banik and P. Biswas, "Wavelength-controlled far-field optical binding for substrate-independent clustering of plasmonic gold nanospheres in fluidic environment," *Proc. Int. Conf. Quantum Photonics, Artificial Intelligence, and Networking (QPAIN)*, 2025, pp. 1–6. [doi](https://doi.org/10.1109/QPAIN66474.2025.11171907)
+3. P. Biswas, D. Banik, S. K. Arnob and **A. Al Soykot**, "Highly sensitive SPR biosensor based on Ag/Pd bimetallic films and halide perovskite for uric acid detection," *Proc. QPAIN*, 2025, pp. 1–5. [doi](https://doi.org/10.1109/QPAIN66474.2025.11172083)
 
 Two journal manuscripts are under review.
 
