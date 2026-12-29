@@ -30,6 +30,6 @@ Tunnel FETs switch by quantum tunneling through a barrier, so they can turn on m
 
 ![Free energy of a ferroelectric and its polarization-field curve](../figures/background/ferroelectric.png)
 
-*Textbook illustration with published material values, not a device result. The dashed part is the negative-capacitance region. It is unstable on its own, and a series capacitance such as the transistor can stabilize it.*
+*Textbook illustration with published material values, not a device result. The dashed part is the negative-capacitance region. It is unstable on its own, and a series capacitance such as the transistor can stabilize it. [Model and code](https://github.com/saikatabdullah120-star/-device-physics-tools/blob/main/docs/ferroelectric.md)*
 
 Reference: S. Salahuddin and S. Datta, [Nano Lett. 8, 405 (2008)](https://doi.org/10.1021/nl071804g)

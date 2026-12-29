@@ -26,7 +26,7 @@ pip install -r requirements.txt
 python scripts/published_results.py
 ```
 
-The script reads the published numbers in [`data`](data) and writes the two result figures. The other figures are textbook illustrations and are not research results.
+The script reads the published numbers in [`data`](data) and writes the two result figures. The background figures come from [device-physics-tools](https://github.com/saikatabdullah120-star/-device-physics-tools), a separate set of tested textbook models.
 
 Unpublished data and figures from work under review or shared with collaborators are not in this repository.
 
