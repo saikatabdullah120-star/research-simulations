@@ -12,7 +12,7 @@
 
 ![Reaction rate against temperature for three example barriers](../figures/background/rates.png)
 
-*Textbook illustration with example barriers, not a thesis result. A lower barrier makes a step much faster. The rate is for a step that starts from a bound reactant complex. [Model and code](https://github.com/saikatabdullah120-star/device-physics-tools/blob/main/docs/rates.md)*
+*Textbook illustration with example barriers, not a thesis result. A lower barrier makes a step much faster. The rate is for a step that starts from a bound reactant complex.*
 
 Reference: H. Eyring, [J. Chem. Phys. 3, 107 (1935)](https://doi.org/10.1063/1.1749604)
 

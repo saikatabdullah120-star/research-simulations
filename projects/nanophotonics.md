@@ -40,6 +40,6 @@
 
 ![Forward force of light on a polystyrene sphere against its radius](../figures/background/mie_force.png)
 
-*Textbook illustration, not a result from this project. A plane wave only pushes a sphere forward, so this does not explain a sideways force. [Model and code](https://github.com/saikatabdullah120-star/device-physics-tools/blob/main/docs/mie.md)*
+*Textbook illustration, not a result from this project. A plane wave only pushes a sphere forward, so this does not explain a sideways force.*
 
 Reference: C. F. Bohren and D. R. Huffman, *Absorption and Scattering of Light by Small Particles* (Wiley, 1983)

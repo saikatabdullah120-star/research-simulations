@@ -12,8 +12,6 @@
 
 ![Transmon energy levels against offset charge, and the trade-off between charge noise and anharmonicity](../figures/background/transmon.png)
 
-*Textbook illustration, not a device result. A larger ratio of Josephson energy to charging energy lowers the charge sensitivity exponentially, while the anharmonicity falls only slowly. [Model and code](https://github.com/saikatabdullah120-star/device-physics-tools/blob/main/docs/transmon.md)*
-
-How fine a mesh a resonator simulation needs is shown in a [convergence study](https://github.com/saikatabdullah120-star/device-physics-tools/blob/main/docs/cpw.md) against an exact solution.
+*Textbook illustration, not a device result. A larger ratio of Josephson energy to charging energy lowers the charge sensitivity exponentially, while the anharmonicity falls only slowly.*
 
 Reference: J. Koch et al., [Phys. Rev. A 76, 042319 (2007)](https://doi.org/10.1103/PhysRevA.76.042319)
